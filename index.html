@@ -1,0 +1,243 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Redes da Maré - Controle de Trabalho</title>
+    <meta
+      name="description"
+      content="Painel web para acompanhar projetos, solicitações e fluxo de inscrições da Redes da Maré."
+    />
+    <link rel="preload" as="image" href="assets/operations-visual.png" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <aside class="sidebar" aria-label="Navegação principal">
+        <a class="brand" href="#inicio" aria-label="Ir para o início">
+          <span class="brand-mark">RM</span>
+          <span>
+            <strong>Redes da Maré</strong>
+            <small>Controle de Trabalho</small>
+          </span>
+        </a>
+
+        <nav class="nav-list">
+          <a href="#projetos">Projetos</a>
+          <a href="#fluxo">Fluxo de Inscrição</a>
+          <a href="#solicitacoes">Solicitações</a>
+          <a href="#acoes">Ações</a>
+          <a href="#rotina">Rotina</a>
+        </nav>
+
+        <div class="sidebar-note">
+          <span class="status-dot"></span>
+          <p>Base original preservada no Notion. Este site é uma versão web local.</p>
+        </div>
+      </aside>
+
+      <div class="content-shell">
+        <header class="topbar">
+          <a class="mobile-brand" href="#inicio">Redes da Maré</a>
+          <button class="menu-button" type="button" aria-expanded="false" aria-controls="mobile-menu">
+            <span></span>
+            <span></span>
+            <span></span>
+          </button>
+        </header>
+
+        <nav class="mobile-menu" id="mobile-menu" aria-label="Menu mobile">
+          <a href="#projetos">Projetos</a>
+          <a href="#fluxo">Fluxo de Inscrição</a>
+          <a href="#solicitacoes">Solicitações</a>
+          <a href="#acoes">Ações</a>
+          <a href="#rotina">Rotina</a>
+        </nav>
+
+        <main>
+          <section class="hero" id="inicio">
+            <div class="hero-copy">
+              <span class="eyebrow">Painel operacional</span>
+              <h1>Redes da Maré - Controle de Trabalho</h1>
+              <p>
+                Área para acompanhar projetos de tecnologia, solicitações automáticas,
+                fluxo de inscrições, ações por tema e rotina operacional.
+              </p>
+              <div class="hero-actions" aria-label="Acessos rápidos">
+                <a class="button primary" href="https://app.notion.com/p/37dc1484f27b81cab7d5fe2f49bd0f40" target="_blank" rel="noreferrer">
+                  Abrir Notion
+                </a>
+                <a class="button secondary" href="#solicitacoes">Ver solicitações</a>
+              </div>
+            </div>
+
+            <div class="hero-visual" aria-label="Visual do painel">
+              <img src="assets/operations-visual.png" alt="" />
+              <div class="metric-strip" aria-label="Resumo do painel">
+                <div>
+                  <strong>3</strong>
+                  <span>Bases</span>
+                </div>
+                <div>
+                  <strong>5</strong>
+                  <span>Visões</span>
+                </div>
+                <div>
+                  <strong>8h</strong>
+                  <span>Rotina diária</span>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <section class="section" id="projetos">
+            <div class="section-heading">
+              <span class="section-kicker">Projetos</span>
+              <h2>Projetos de Tecnologia</h2>
+              <p>Área para acompanhar iniciativas, prazos, responsáveis, prioridades e próximas ações.</p>
+            </div>
+
+            <div class="resource-grid">
+              <a class="resource-card accent-teal" href="https://app.notion.com/p/f4f72fc34f9845718a1ee4b1aaa22069" target="_blank" rel="noreferrer">
+                <span class="card-label">Base</span>
+                <h3>Projetos de Tecnologia</h3>
+                <p>Status, prioridade, área, responsável, início, prazo, próxima ação, links e observações.</p>
+              </a>
+              <div class="info-panel">
+                <h3>Visualizações criadas</h3>
+                <ul class="pill-list">
+                  <li>Quadro por status</li>
+                  <li>Prazos</li>
+                </ul>
+              </div>
+            </div>
+          </section>
+
+          <section class="section" id="fluxo">
+            <div class="section-heading">
+              <span class="section-kicker">Fluxo de Inscrição</span>
+              <h2>Controle de inscrições e demandas</h2>
+              <p>Área para controlar novas inscrições dos projetos: chegada, conferência, pendências, importação, contato e conclusão.</p>
+            </div>
+
+            <div class="workflow-grid">
+              <article class="workflow-step">
+                <span>01</span>
+                <h3>Solicitações automáticas</h3>
+                <p>Acompanhar demandas vindas da planilha <code>formulário_editais de curso</code>.</p>
+              </article>
+              <article class="workflow-step">
+                <span>02</span>
+                <h3>Passo a passo por tema</h3>
+                <p>Saber qual tema resolver, quais ações fazer em ordem e o que já foi finalizado.</p>
+              </article>
+              <article class="workflow-step">
+                <span>03</span>
+                <h3>Controle geral</h3>
+                <p>Registrar demandas, inscrições, pendências e acompanhamentos gerais.</p>
+              </article>
+            </div>
+          </section>
+
+          <section class="section split-section" id="solicitacoes">
+            <div>
+              <span class="section-kicker">Solicitações automáticas</span>
+              <h2>Solicitação - Fluxo de Inscrição</h2>
+              <p>
+                Base para acompanhar solicitações vindas da planilha, especialmente as mais recentes
+                sem link preenchido e com status diferente de <code>FINALIZADO</code>.
+              </p>
+              <a class="button primary" href="https://app.notion.com/p/692738f3b7a148058b6068b7510cdc9f" target="_blank" rel="noreferrer">
+                Abrir base de solicitações
+              </a>
+            </div>
+
+            <div class="stacked-panel">
+              <h3>Visualizações</h3>
+              <div class="view-row">
+                <strong>Solicitações recentes sem link</strong>
+                <span>Ordenada por data/hora</span>
+              </div>
+              <div class="view-row">
+                <strong>Por status</strong>
+                <span>Quadro operacional</span>
+              </div>
+              <div class="view-row">
+                <strong>Todas as solicitações importadas</strong>
+                <span>Histórico completo</span>
+              </div>
+            </div>
+          </section>
+
+          <section class="section split-section" id="acoes">
+            <div>
+              <span class="section-kicker">Ações</span>
+              <h2>Ações - Fluxo de Inscrições</h2>
+              <p>
+                Base para transformar cada solicitação em ações por tema, com ordem de execução,
+                status, prioridade, prazo e marcação de finalização.
+              </p>
+              <a class="button primary" href="https://app.notion.com/p/9ed59ce8a5634a888daa996d5991493f" target="_blank" rel="noreferrer">
+                Abrir ações
+              </a>
+            </div>
+
+            <div class="kanban-preview" aria-label="Exemplo de organização das ações">
+              <div>
+                <span>A fazer</span>
+                <p>Identificar tema e demanda</p>
+              </div>
+              <div>
+                <span>Fazendo</span>
+                <p>Criar link ou conferir dados</p>
+              </div>
+              <div>
+                <span>Finalizada</span>
+                <p>Registrar link e observações</p>
+              </div>
+            </div>
+          </section>
+
+          <section class="section" id="controle">
+            <div class="section-heading">
+              <span class="section-kicker">Controle geral</span>
+              <h2>Fluxo de Inscrições</h2>
+              <p>Base para registrar demandas, inscrições, pendências e acompanhamentos gerais.</p>
+            </div>
+
+            <a class="wide-link" href="https://app.notion.com/p/996cca183c5144428043a67bd0fb9716" target="_blank" rel="noreferrer">
+              <span>
+                <strong>Abrir Fluxo de Inscrições</strong>
+                <small>Fluxo por status, pendências, prontas para importar, retornos e todas as inscrições.</small>
+              </span>
+              <span aria-hidden="true">→</span>
+            </a>
+          </section>
+
+          <section class="section routine" id="rotina">
+            <div class="section-heading">
+              <span class="section-kicker">Rotina sugerida</span>
+              <h2>Sequência de trabalho</h2>
+            </div>
+
+            <div class="routine-list" data-checklist>
+              <label><input type="checkbox" /> Começar pela visualização <code>Solicitações recentes sem link</code>.</label>
+              <label><input type="checkbox" /> Transformar cada solicitação em ações, quando necessário.</label>
+              <label><input type="checkbox" /> Seguir a coluna <code>Ordem</code> no passo a passo.</label>
+              <label><input type="checkbox" /> Marcar <code>Finalizada</code> e mudar <code>Status</code> ao concluir.</label>
+              <label><input type="checkbox" /> Usar <code>Resumo do propósito</code> para orientar a execução.</label>
+              <label><input type="checkbox" /> Registrar links e observações quando necessário.</label>
+            </div>
+          </section>
+        </main>
+
+        <footer class="footer">
+          <span>Redes da Maré - Controle de Trabalho</span>
+          <span>Site local gerado a partir do conteúdo preservado no Notion.</span>
+        </footer>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
